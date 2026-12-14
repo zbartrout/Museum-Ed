@@ -27,6 +27,7 @@ footer.bar{border-bottom:0;border-top:1px solid var(--line)}
 nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px}
 .hero h1{font-size:clamp(3.15rem,6.1vw,5.85rem)}
 figure img{height:auto;aspect-ratio:1.18}
+.homepage-photo img{aspect-ratio:auto}
 .minor{font-size:.925rem;margin:1.15rem 0 0;color:var(--muted)}
 .collection .features{margin-bottom:0}
 .writing-card,.features .writing-card{background:var(--green)}
